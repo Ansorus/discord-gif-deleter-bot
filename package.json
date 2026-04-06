@@ -1,0 +1,22 @@
+{
+	"name": "mp-discord-bot",
+	"version": "1.0.0",
+	"private": true,
+	"vars": {},
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest"
+	},
+	"type": "module",
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.13.4",
+		"vitest": "^4.1.2",
+		"wrangler": "^4.77.0"
+	},
+	"dependencies": {
+		"discord-interactions": "^4.4.0",
+		"tweetnacl": "^1.0.3"
+	}
+}
